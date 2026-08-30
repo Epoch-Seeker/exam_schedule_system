@@ -123,9 +123,7 @@ def get_faculty_by_coursecode(
 
 @app.get("/", response_class=HTMLResponse)
 def home(request: Request):
-    return templates.TemplateResponse("home.html", {
-        "request": request
-    })
+    return templates.TemplateResponse(request=request, name="home.html", context={"request": request})
 
 if __name__ == "__main__":
     import uvicorn

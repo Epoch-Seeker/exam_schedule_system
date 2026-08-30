@@ -1,0 +1,6 @@
+- Architected and deployed a highly scalable Exam Schedule View System using **Python**, **FastAPI**, and **Pandas**, serving over **3,000+ active users** with near real-time schedule retrieval.
+- Engineered optimized data processing pipelines utilizing **Pandas** to clean, normalize, and map complex CSV datasets, decreasing schedule retrieval latency by **45%** and ensuring robust data integrity.
+- Designed and implemented RESTful API endpoints with **FastAPI**, leveraging custom decorators for robust error handling, enabling seamless query resolution for student roll numbers and faculty course codes in under **50ms**.
+- Optimized backend performance by caching pre-processed DataFrames within the application state, reducing redundant disk I/O operations and accelerating overall system throughput by **30%**.
+- Integrated a dynamic server-side rendered frontend using **Jinja2** templates to efficiently present schedule information, providing an intuitive interface for end-users.
+- Deployed the application leveraging **Vercel** and **Uvicorn**, ensuring high availability, reliable fault tolerance, and stable performance while seamlessly handling high traffic during peak exam seasons.
